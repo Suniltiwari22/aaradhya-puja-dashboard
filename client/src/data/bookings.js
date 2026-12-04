@@ -1,0 +1,48 @@
+
+export const bookings = [
+  {
+    _id: '1',
+    bookingId: 'AS-2026-001',
+    devoteeName: 'Rahul Sharma',
+    pujaName: 'Rudrabhishek Puja',
+    bookingDate: '2026-12-05',
+    amount: 5100,
+    status: 'Confirmed',
+  },
+  {
+    _id: '2',
+    bookingId: 'AS-2026-002',
+    devoteeName: 'Priya Verma',
+    pujaName: 'Satyanarayan Puja',
+    bookingDate: '2026-12-06',
+    amount: 3100,
+    status: 'Pending',
+  },
+  {
+    _id: '3',
+    bookingId: 'AS-2026-003',
+    devoteeName: 'Amit Kumar',
+    pujaName: 'Mahamrityunjaya Jaap',
+    bookingDate: '2026-12-07',
+    amount: 11000,
+    status: 'In Progress',
+  },
+  {
+    _id: '4',
+    bookingId: 'AS-2026-004',
+    devoteeName: 'Neha Singh',
+    pujaName: 'Ganesh Puja',
+    bookingDate: '2026-12-08',
+    amount: 2100,
+    status: 'Completed',
+  },
+  {
+    _id: '5',
+    bookingId: 'AS-2026-005',
+    devoteeName: 'Vikas Gupta',
+    pujaName: 'Navgraha Shanti Puja',
+    bookingDate: '2026-12-09',
+    amount: 7100,
+    status: 'Pending',
+  },
+]
