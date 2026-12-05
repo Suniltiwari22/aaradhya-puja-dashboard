@@ -9,9 +9,6 @@ A full-stack web application for managing Puja bookings through an admin dashboa
 - **Search and Filters:** Search bookings and filter by status.
 - **Booking Status Management:** Manage Pending, Confirmed, In Progress, and Completed bookings.
 - **Analytics Dashboard:** Visualize booking performance using charts.
-- **Date-wise Filtering:** Filter analytics using a selected date range.
-- **Status Breakdown:** View booking status percentages.
-- **CSV Export:** Download booking reports.
 - **Refresh Analytics:** Fetch the latest booking information.
 - **Responsive UI:** Designed for desktop and smaller screens.
 
@@ -124,17 +121,6 @@ http://localhost:5173
 This project uses MongoDB for storing Puja booking information.
 
 Make sure MongoDB is connected and the backend environment variables are configured before running the application.
-
-## Screenshots
-
-Add your actual application screenshots here after capturing them.
-
-Suggested screenshots:
-
-- Dashboard Overview
-- Booking Management
-- Add/Edit Booking Form
-- Analytics Dashboard
 
 ## Author
 
